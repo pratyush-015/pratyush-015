@@ -125,15 +125,14 @@ An intelligent document search system that uses LLMs and retrieval-augmented gen
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ [Benchmark Hosting Platform](https://github.com/pratyush-015/benchmark-hosting-platform)
+### 💓 [Predictive Maintenance System](https://github.com/pratyush-015/predictive-maintenance-system)
 
-A distributed benchmarking platform for running workloads in isolated environments, collecting performance metrics and comparing results.
+Pulse monitors CPU, memory and disk activity in real time. It uses machine learning to flag anomalies and shows alerts on a live dashboard.
 
-`FastAPI` `Docker` `Redis` `Kafka`
+`Python` `FastAPI` `React` `Docker`
 
-<a href="https://github.com/pratyush-015/benchmark-hosting-platform">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-7F3FBF?style=flat-square&logo=github&logoColor=white" alt="View Benchmark Hosting Platform" />
-</a>
+<a href="https://github.com/pratyush-015/predictive-maintenance-system"><img src="https://img.shields.io/badge/VIEW_SOURCE-7F3FBF?style=flat-square&logo=github&logoColor=white" alt="View Predictive Maintenance System source" /></a>&nbsp;
+<a href="https://predictivemaintenancesystemone.vercel.app/login" title="Open Pulse · Sign-in required"><img src="https://img.shields.io/badge/LIVE_DEMO-08796F?style=flat-square&logo=vercel&logoColor=white" alt="Live demo of Pulse (sign-in required)" /></a>
 
 </td>
 </tr>
@@ -146,9 +145,8 @@ A data analytics platform for exploring retail transactions, customer behavior, 
 
 `Python` `SQL` `Power BI` `Analytics`
 
-<a href="https://github.com/pratyush-015/retail-customer-platform">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-7F3FBF?style=flat-square&logo=github&logoColor=white" alt="View Retail Customer Platform" />
-</a>
+<a href="https://github.com/pratyush-015/retail-customer-platform"><img src="https://img.shields.io/badge/VIEW_SOURCE-7F3FBF?style=flat-square&logo=github&logoColor=white" alt="View Retail Customer Platform source" /></a>&nbsp;
+<a href="https://retail-customer-platform.onrender.com/" title="Open the Retail Insights dashboard"><img src="https://img.shields.io/badge/LIVE_DEMO-08796F?style=flat-square&logo=render&logoColor=white" alt="Live demo of Retail Customer Platform" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -215,16 +213,8 @@ A virtual environment for exploring vehicle dynamics, controller behavior and th
 
 ### Artificial Intelligence & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark&perline=5" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV, Anaconda" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/NumPy-141321?style=flat-square&logo=numpy&logoColor=A9FEF7" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-141321?style=flat-square&logo=pandas&logoColor=BB86FC" alt="Pandas" />
-<img src="https://img.shields.io/badge/Keras-141321?style=flat-square&logo=keras&logoColor=FE428E" alt="Keras" />
-<img src="https://img.shields.io/badge/Matplotlib-141321?style=flat-square&logo=python&logoColor=F8D847" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Plotly-141321?style=flat-square&logo=plotly&logoColor=A9FEF7" alt="Plotly" />
-<img src="https://img.shields.io/badge/Streamlit-141321?style=flat-square&logo=streamlit&logoColor=FE428E" alt="Streamlit" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark&perline=5" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV, Anaconda" /><br>
+<img src="https://skills.syvixor.com/api/icons?i=numpy,pandas,keras,matplotlib,plotly,streamlit" alt="NumPy, Pandas, Keras, Matplotlib, Plotly, Streamlit" />
 
 <br>
 
@@ -303,9 +293,8 @@ A virtual environment for exploring vehicle dynamics, controller behavior and th
 
 <br>
 
-<a href="https://github.com/pratyush-015">
-<img width="85%" src="https://pixel-profile.vercel.app/api/github-stats?username=pratyush-015&theme=monica&screen_effect=true&hide=avatar&pixelate_avatar=false" alt="Retro GitHub statistics" />
-</a>
+<a href="https://github.com/pratyush-015?tab=overview"><img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pratyush-015&theme=radical" alt="GitHub stars, commits, pull requests, issues and contributions" /></a>
+<a href="https://github.com/pratyush-015?tab=repositories"><img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pratyush-015&theme=radical" alt="Top languages by commit" /></a>
 
 <br><br>
 
@@ -328,7 +317,13 @@ A virtual environment for exploring vehicle dynamics, controller behavior and th
 
 <br>
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=pratyush-015&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6&row=2" alt="GitHub trophies" />
+<a href="https://github.com/pratyush-015?achievement=pull-shark&tab=achievements"><img width="92" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" title="Pull Shark" /></a>&nbsp;
+<a href="https://github.com/pratyush-015?achievement=yolo&tab=achievements"><img width="92" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" title="YOLO" /></a>&nbsp;
+<a href="https://github.com/pratyush-015?achievement=quickdraw&tab=achievements"><img width="92" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" title="Quickdraw" /></a>
+
+[**Pull Shark**](https://github.com/pratyush-015?achievement=pull-shark&tab=achievements)　·　[**YOLO**](https://github.com/pratyush-015?achievement=yolo&tab=achievements)　·　[**Quickdraw**](https://github.com/pratyush-015?achievement=quickdraw&tab=achievements)
+
+<sub><a href="https://github.com/pratyush-015?tab=achievements">View all GitHub achievements ↗</a></sub>
 
 </details>
 
@@ -339,9 +334,21 @@ A virtual environment for exploring vehicle dynamics, controller behavior and th
 
 <br>
 
-<img src="https://github-contributor-stats.vercel.app/api?username=pratyush-015&limit=5&theme=radical&hide_border=true&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
+<!-- TOP-REPOS:START -->
 
-<br><br>
+| Rank | Repository | Public commits |
+|:---:|:---|---:|
+| 🥇 | [MedVault](https://github.com/pratyush-015/MedVault) | **16** |
+| 🥈 | [Code_Assistant](https://github.com/pratyush-015/Code_Assistant) | **15** |
+| 🥉 | [VeriQuery](https://github.com/pratyush-015/VeriQuery) | **13** |
+| `04` | [Movie-Website](https://github.com/pratyush-015/Movie-Website) | **11** |
+| `05` | [smart_model_pricing](https://github.com/pratyush-015/smart_model_pricing) | **10** |
+
+<sub>My public commits by repository · 26 Dec 2026</sub>
+
+<!-- TOP-REPOS:END -->
+
+<br>
 
 <a href="https://github.com/pratyush-015?tab=repositories">
 <img src="https://img.shields.io/badge/BROWSE_REPOSITORIES-141321?style=for-the-badge&logo=github&logoColor=FE428E" alt="Browse repositories" />
