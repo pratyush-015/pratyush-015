@@ -1,0 +1,112 @@
+# Optional. Place this file in .github/workflows/ in the profile repository.
+# Only the block between TOP-REPOS markers changes, and only if the rankings change.
+name: Refresh public repository leaderboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'pratyush-015/pratyush-015'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Refresh the five public repositories with the most commits
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          import base64
+          import datetime as dt
+          import json
+          import os
+          import urllib.request
+          from collections import Counter
+
+          def api(path, method="GET", payload=None):
+              body = json.dumps(payload).encode() if payload is not None else None
+              req = urllib.request.Request(
+                  "https://api.github.com/" + path, data=body, method=method,
+                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                           "Content-Type": "application/json",
+                           "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  data = json.load(response)
+              if data.get("errors"):
+                  raise RuntimeError("Incomplete GitHub response. Keeping the current leaderboard.")
+              return data
+
+          query = """
+          query($login: String!, $start: DateTime!, $end: DateTime!) {
+            user(login: $login) {
+              contributionsCollection(from: $start, to: $end) {
+                commitContributionsByRepository(maxRepositories: 100) {
+                  repository { nameWithOwner visibility }
+                  contributions(first: 100) {
+                    nodes { commitCount }
+                    pageInfo { hasNextPage }
+                  }
+                }
+              }
+            }
+          }
+          """
+          owner = os.environ["GITHUB_REPOSITORY_OWNER"]
+          now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+          counts = Counter()
+          # Quarters contain at most 92 daily records per repository.
+          for year in range(2023, now.year + 1):
+              for month in (1, 4, 7, 10):
+                  start = dt.datetime(year, month, 1, tzinfo=dt.timezone.utc)
+                  if start > now:
+                      break
+                  next_start = start.replace(year=year + 1, month=1) if month == 10 else start.replace(month=month + 3)
+                  end = min(now, next_start - dt.timedelta(seconds=1))
+                  variables = {"login": owner, "start": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                               "end": end.strftime("%Y-%m-%dT%H:%M:%SZ")}
+                  result = api("graphql", "POST", {"query": query, "variables": variables})
+                  rows = result["data"]["user"]["contributionsCollection"]["commitContributionsByRepository"]
+                  if len(rows) >= 100:
+                      raise RuntimeError("Repository limit reached. Skipping partial results.")
+                  for item in rows:
+                      if item["repository"]["visibility"] != "PUBLIC":
+                          continue
+                      days = item["contributions"]
+                      if days["pageInfo"]["hasNextPage"]:
+                          raise RuntimeError("Incomplete daily results.")
+                      counts[item["repository"]["nameWithOwner"]] += sum(d["commitCount"] for d in days["nodes"])
+
+          if len(counts) < 5:
+              raise RuntimeError("Insufficient public data. Keeping the current leaderboard.")
+          best = sorted(counts.items(), key=lambda t: (-t[1], t[0].casefold()))[:5]
+          lines = ["| Rank | Repository | Public commits |", "|:---:|:---|---:|"]
+          for badge, (slug, total) in zip(["🥇", "🥈", "🥉", "`04`", "`05`"], best):
+              repo_owner, name = slug.split("/")
+              label = name if repo_owner.casefold() == owner.casefold() else slug
+              lines.append(f"| {badge} | [{label}](https://github.com/{slug}) | **{total}** |")
+
+          path = "repos/" + os.environ["GITHUB_REPOSITORY"] + "/contents/README.md"
+          file = api(path)
+          text = base64.b64decode(file["content"]).decode()
+          left, right = "<!-- TOP-REPOS:START -->", "<!-- TOP-REPOS:END -->"
+          if text.count(left) != 1 or text.count(right) != 1 or text.index(left) >= text.index(right):
+              raise RuntimeError("Missing or ambiguous leaderboard markers.")
+          prefix, block = text.split(left)
+          old, suffix = block.split(right)
+          table = "\n".join(lines)
+          if table in old:
+              print("No leaderboard changes.")
+          else:
+              stamp = now.strftime("%d %b %Y").lstrip("0")
+              updated = f"{prefix}{left}\n\n{table}\n\n<sub>My public commits by repository · {stamp}</sub>\n\n{right}{suffix}"
+              api(path, "PUT", {"sha": file["sha"], "message": "Refresh public repository leaderboard",
+                                "content": base64.b64encode(updated.encode()).decode()})
