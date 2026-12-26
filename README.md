@@ -1,5 +1,5 @@
 <!-- ============================================================
-     PLAYER 015  •  GITHUB PROFILE
+     Pratyush 015  •  GITHUB PROFILE
      Theme: Radical / Retro Arcade / Midnight Terminal
      ============================================================ -->
 
@@ -11,7 +11,7 @@
 
 <br><br>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=46&duration=1800&pause=1000&color=FE428E&center=true&vCenter=true&repeat=false&width=900&height=100&lines=PLAYER+015" alt="PLAYER 015" />
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=46&duration=1800&pause=1000&color=FE428E&center=true&vCenter=true&repeat=false&width=900&height=100&lines=Pratyush+015" alt="Pratyush-015" />
 
 <img width="100%" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2800&pause=1500&color=A9FEF7&center=true&vCenter=true&width=900&height=55&lines=INITIALIZING+SYSTEM...;LOADING+DEVELOPER+PROFILE...;BACKEND+ENGINEERING;ARTIFICIAL+INTELLIGENCE;DISTRIBUTED+SYSTEMS;OPEN+SOURCE+ENTHUSIAST;SYSTEM+ONLINE." alt="Backend Engineering, Artificial Intelligence, Distributed Systems and Open Source" />
 
