@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 # 💫 About Me:
-🔭 Currently building scalable backend systems, AI-powered applications and developer tools.<br><br>👯 Looking to collaborate on open-source projects involving distributed systems, AI/ML, developer infrastructure and automation.<br><br>🤝 Open to exploring challenging engineering problems, research-driven projects and innovative ideas.<br><br>🌱 Currently diving deeper into LLMs, Agentic AI, RAG, MLOps and distributed computing.<br><br>💬 Ask me about C++, Python, backend engineering, system design, machine learning and competitive programming.<br><br>⚡ Fun fact — I spend more time figuring out how things work than actually using them.
+🔭 Currently building scalable backend systems, AI-powered applications and developer tools.<br>👯 Looking to collaborate on open-source projects involving distributed systems, AI/ML, developer infrastructure and automation.<br>🤝 Open to exploring challenging engineering problems, research-driven projects and innovative ideas.<br>🌱 Currently diving deeper into LLMs, Agentic AI, RAG, MLOps and distributed computing.<br>💬 Ask me about C++, Python, backend engineering, system design, machine learning and competitive programming.<br>⚡ Fun fact — I spend more time figuring out how things work than actually using them.
 
 
 ## 🌐 Socials:
