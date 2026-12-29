@@ -86,8 +86,6 @@ interests:
   - Performance Optimization
 ```
 
-> ⚡ **Fun fact** — I'll install a tool to save five minutes and spend the next two hours reading its source code.
-
 <br>
 
 <div align="center">
