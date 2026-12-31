@@ -11,7 +11,7 @@
 
 <br><br>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=46&duration=1800&pause=1000&color=FE428E&center=true&vCenter=true&repeat=false&width=900&height=100&lines=Pratyush+015" alt="Pratyush-015" />
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=46&duration=1800&pause=1000&color=FE428E&center=true&vCenter=true&repeat=false&width=900&height=100&lines=Pratyush_015" alt="Pratyush-015" />
 
 <img width="100%" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2800&pause=1500&color=A9FEF7&center=true&vCenter=true&width=900&height=55&lines=INITIALIZING+SYSTEM...;LOADING+DEVELOPER+PROFILE...;BACKEND+ENGINEERING;ARTIFICIAL+INTELLIGENCE;DISTRIBUTED+SYSTEMS;OPEN+SOURCE+ENTHUSIAST;SYSTEM+ONLINE." alt="Backend Engineering, Artificial Intelligence, Distributed Systems and Open Source" />
 
@@ -47,7 +47,7 @@
 
 <img align="right" width="155" src="https://skillicons.dev/icons?i=cpp,py,ts,fastapi,pytorch,docker,postgres,redis,kubernetes&theme=dark&perline=3" alt="My core technologies" />
 
-Hey there, fellow developer. 👋
+Hey there, fellow developer.
 
 I'm a developer with a curiosity for how things work under the hood. I enjoy building software, experimenting with intelligent systems and exploring the internals of the tools we use every day.
 
